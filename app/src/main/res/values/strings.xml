@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Practice</string>
+    <string name="_0">0</string>
+    <string name="_1">+1</string>
+    <string name="reset">Reset</string>
+    <string name="_neg1">-1</string>
+    <string name="counter_app">Counter App</string>
+    <string name="history">History:</string>
+    <string name="history_here">history here</string>
+
+</resources>
